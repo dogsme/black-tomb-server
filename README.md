@@ -1,3 +1,13 @@
+---
+title: BLACK TOMB
+emoji: ⚔️
+colorFrom: gray
+colorTo: red
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # BLACK TOMB - Server Dungeon
 
 Authoritative Node.js game server version of BLACK TOMB. The Slapjam HTML zip entry is separate and untouched. This build runs a real server: combat, mob AI, boss telegraphs, the 10 second curse, loot rarity rolls, XP, level, CP, doors, cooldowns and potions are all decided on the server. Clients only send intent. Multiple players share one dungeon instance, see each other, get party HP bars and a simple chat. Solo works fine.
