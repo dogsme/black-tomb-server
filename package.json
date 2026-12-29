@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"},"name":"black-tomb-server","private":true,"scripts":{"start":"node server.js","test":"node test/bot.mjs"},"type":"commonjs","version":"1.0.0"}
